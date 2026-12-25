@@ -1,0 +1,10 @@
+zippto.db
+data/*.csv
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+.agents/
